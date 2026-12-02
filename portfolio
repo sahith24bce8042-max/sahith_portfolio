@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahith Koduru - Resume</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            line-height: 1.5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 30px;
+            border: 1px solid #cccccc;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 1.5px solid #000000;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 24px;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .contact-info {
+            font-size: 14px;
+        }
+
+        .contact-info a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            border-bottom: 1px solid #000000;
+            padding-bottom: 3px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 14.5px;
+        }
+
+        .edu-item {
+            margin-bottom: 10px;
+        }
+
+        .edu-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 14.5px;
+        }
+
+        .edu-sub {
+            font-size: 14px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+            font-size: 14.5px;
+        }
+
+        .actions {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .btn-print {
+            background-color: #ffffff;
+            color: #000000;
+            border: 1px solid #000000;
+            padding: 8px 18px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .btn-print:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        @media (max-width: 600px) {
+            .edu-header {
+                flex-direction: column;
+            }
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .container {
+                border: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            .actions {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>SAHITH KODURU</h1>
+            <div class="contact-info">
+                Vijayawada, India | +91 91543 87297 | 
+                <a href="mailto:sahith91297@gmail.com">sahith91297@gmail.com</a> | 
+                <a href="https://linkedin.com" target="_blank">://linkedin.com</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Objective</h2>
+            <p>
+                B.Tech Computer Science student at VIT-AP University seeking an internship opportunity at Motorq to apply my foundational knowledge of Java, Python, and Data Structures &amp; Algorithms to real-world IoT and data-driven automotive solutions, while contributing to and learning from a fast-paced engineering team.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            
+            <div class="edu-item">
+                <div class="edu-header">
+                    <span>B.Tech, Computer Science and Engineering (Core)</span>
+                    <span>CGPA: 8.7 / 10 (through 4th semester)</span>
+                </div>
+                <div class="edu-sub">VIT-AP University, Andhra Pradesh</div>
+            </div>
+
+            <div class="edu-item">
+                <div class="edu-header">
+                    <span>Intermediate (Class XII)</span>
+                    <span>95.4% (954 / 1000)</span>
+                </div>
+            </div>
+
+            <div class="edu-item">
+                <div class="edu-header">
+                    <span>SSC (Class X)</span>
+                    <span>90.5% (543 / 600)</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Programming Languages:</strong> Java, Python</li>
+                <li><strong>Core Concepts:</strong> Data Structures &amp; Algorithms (fundamentals)</li>
+                <li><strong>Areas of Interest:</strong> Artificial Intelligence, Data Analysis</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <ul>
+                <li>IBM AI Analyst Certification</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Competitive Coding &amp; Problem Solving</li>
+                <li>Exploring AI Tools &amp; Tech Trends</li>
+                <li>Reading &amp; Music</li>
+            </ul>
+        </section>
+
+        <div class="actions">
+            <button class="btn-print" onclick="window.print()">Print / Save as PDF</button>
+        </div>
+    </div>
+
+</body>
+</html>
